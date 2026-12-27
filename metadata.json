@@ -1,0 +1,6 @@
+{
+  "name": "DocVerify — Free AI Document Format Checker",
+  "description": "Free, private AI document format checker for Aadhaar cards, PAN cards, PDFs, and landing page documents. Verify structure, checksums, and scan clarity before you submit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
